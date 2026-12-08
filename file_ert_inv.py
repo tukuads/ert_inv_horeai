@@ -1,5 +1,13 @@
 """Pengolahan & inversi 2D data geolistrik (ERT) ala RES2DINV — CPU, numpy murni.
 
+Dibuat oleh: M. Rudi Susanto, S.Si
+Afiliasi: Mahasiswa Sekolah Pascasarjana UNPAD – Magister Inovasi Regional
+
+Digunakan untuk kepentingan jurnal:
+HoreAI: An Adaptive Satellite–Geoelectrical Framework for Predicting Recurrent
+Peatland Fire Locations in South Sumatra
+(Phase 1: Calibrated Prediction and ERT Survey Targeting)
+
 Alur: input (.dat RES2DINV / tabel C1 C2 P1 P2 I V ρa) → faktor geometri K → QC
       → model blok 2D (lebar = a/2, ketebalan lapisan bertambah 10 %)
       → Jacobian Fréchet half-space homogen (integrasi numerik 3D, sel 2D tak hingga arah y)
